@@ -1,0 +1,57 @@
+
+
+ABDULLAH FAROOQ 
+AI/ML Engineer  | CS Student @ FAST NUCES 
+abdullahfarooq61305@gmail.com  |  +92 325 3876117  |  Faisalabad, Pakistan | github.com/abdullah61305  |  linkedin.com/in/abdullah-farooq-7227752a2   
+ v0-abdullahfarooq-portfolioweb.vercel.app 
+P R O F E S S I O N A L   S U M M A R Y 
+AI/ML Engineer and Computer Science student at FAST NUCES with hands-on production experience building and deploying intelligent systems. Fine-
+tuned large language models on 300k+ samples achieving 59% training loss reduction; engineered an agentic AI career-intelligence platform powered by 
+LLAMA 3.3-70B; and shipped a production system serving 50+ daily records. Proficient across the complete ML pipeline — data engineering, model 
+development, fine-tuning, and deployment — with full-stack skills to bring AI solutions to production. 
+E D U C A T I O N 
+BS Computer Science  —  FAST NUCES, Faisalabad 2023 – 2027 
+Coursework: Artificial Intelligence · Data Science · Algorithm Analysis · Software Engineering · Web Programming · Information Security · Database 
+Management 
+Leadership: Management Head — Dramocrats Society  |  General Secretary — BOL Society  |  MUN Delegate 
+Intermediate (ICS — Computer Science)  —  Punjab College, Faisalabad 2021 – 2023 
+ 
+A I / M L   P R O J E C T S 
+Plug.ai — Agentic Career Intelligence Platform 2026 
+LLAMA 3.3-70B · Groq · JSearch API · Next.js · RAG · Agentic AI 
+• Architected an end-to-end agentic AI platform converting natural language to optimized semantic queries, aggregating live job listings from 
+LinkedIn, Google, and Glassdoor via JSearch API. 
+• Implemented a PDF-to-listing profile-matching algorithm generating real-time Match Scores using applied NLP and document intelligence. 
+ 
+LexGuard AI — Legal Domain LLM Fine-Tuning 2026 
+Llama 3.2-3B · QLoRA · Unsloth · Hugging Face · 4-bit Quantization 
+• Fine-tuned Llama 3.2-3B on 300k+ legal domain samples using QLoRA; achieved 59% training loss reduction (2.76 → 1.13) and ~70% GPU memory 
+savings via 4-bit quantization. 
+• Deployed fine-tuned model to Hugging Face Spaces, covering the full lifecycle from dataset preparation to production deployment. 
+ 
+Commercial Data ETL & Predictive Analytics Pipeline 2025 
+Python · SQL · Pandas · NumPy · Statistical Modeling 
+• Engineered a multi-million-row ETL pipeline with optimized SQL; improved data quality ~50% and delivered trend analysis reports with UML and 
+high-level system design documentation. 
+ 
+Customer Churn Prediction Model 2025 
+Scikit-learn · Random Forest · Python · Feature Engineering 
+• Trained a Random Forest classifier achieving 83% accuracy and 0.76 F1-score via systematic feature engineering, hyperparameter tuning, and 
+reproducible ML pipelines. 
+ 
+E X P E R I E N C E 
+Freelance Full Stack Developer — Cardiology Clinic Management System 2025 
+Next.js · Supabase · PostgreSQL · RESTful APIs 
+• Designed and deployed a production-grade clinic system fully replacing manual patient tracking; handled 50+ daily records via real-time dashboard 
+with 90% reduction in scheduling errors. 
+• Sole developer across the complete SDLC — requirements, design, UI/UX, backend, and deployment — applying secure coding practices and 
+database optimization throughout. 
+ 
+T E C H N I C A L   S K I L L S 
+Programming Languages: Python, JavaScript, SQL, C++ 
+AI/ML Technologies: LLM Fine-Tuning (QLoRA, Unsloth), Llama 3.2/3.3, LLAMA 3.3-70B, Hugging Face, Agentic AI, RAG Pipelines, Scikit-learn, Pandas, 
+NumPy, Deep Learning, NLP, Model Deployment 
+Web Technologies: Next.js, React.js, Node.js, Express.js, Tailwind CSS, RESTful APIs 
+Databases: MySQL, MongoDB, Subase, SQL Query Optimization, Database Design 
+Cybersecurity: Penetration Testing, Vulnerability Assessment, Web Application Security, Secure Coding 
+Software Engineering: SDLC, Requirements Engineering, SRS Documentation, UML Diagrams, High-Level System Design 
